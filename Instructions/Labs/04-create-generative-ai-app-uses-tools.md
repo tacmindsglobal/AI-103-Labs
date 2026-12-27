@@ -12,6 +12,8 @@ In this exercise, you'll use the Microsoft Foundry portal and the Responses API 
 
 This exercise takes approximately **30** minutes.
 
+> **Important (hosted labs such as Skillable or XtremeLabs)**: Open this page in the web browser **inside the lab virtual machine**, and copy and paste the code there. Don't use the lab's **Type** button, and don't paste code from your own computer into the lab machine: both type the code letter by letter, and Visual Studio Code then changes the spaces at the start of the lines, which breaks Python code.
+
 > **Note**: Some of the technologies used in this exercise are in preview or in active development. You may experience some unexpected behavior, warnings, or errors.
 
 ## Prerequisites
@@ -38,6 +40,8 @@ Microsoft Foundry uses projects to organize models, resources, data, and other a
     - **Resource group**: *Create or select a resource group*
     - **Region**: Select any of the **AI Foundry recommended** regions in **[this list](https://learn.microsoft.com/azure/foundry/openai/how-to/responses#region-availability)**
 
+    > **Hosted labs**: When you create the project, make sure the **Set up recommended resources** option is **not** selected (untick it), so that you create each resource yourself by following these steps.
+
 1. Wait for your project to be created. Then view its home page.
 
 ## Deploy a model
@@ -47,6 +51,8 @@ Next, let's deploy a model that you'll use in your chat application.
 1. Now you're ready to explore models. On the **Discover** page, select the **Models** tab to view the Microsoft Foundry model catalog.
 1. In the model catalog, search for `gpt-5.2`.
 1. Review the model card, and then deploy it using the default settings.
+
+    > **Hosted labs**: Before you deploy, make sure the deployment name is exactly `gpt-5.2`. The lab environment may deny other names.
 1. When the model has been deployed, it will open in the model playground.
 
 ## Experiment with tools in the playground
@@ -108,6 +114,7 @@ The initial application files you'll need to develop your chat application are p
     - **.env** (the application configuration file)
     - **requirements.txt** (the Python package dependencies that need to be installed)
     - **tools-app.py** (the code file for the application)
+    - **tools-app-complete.py** (the finished code, if you get stuck)
 
 1. In the **Explorer** pane, right-click the **tools-app** folder containing the application files, and select **Open in integrated terminal** (or open a terminal in the **Terminal** menu and navigate to the */labfiles/tools/python/tools-app* folder.)
 
@@ -219,6 +226,8 @@ The initial application files you'll need to develop your chat application are p
     <summary><b>Prefer to copy the final code?</b> Select here to see the complete tools-app.py</summary>
 
     In **tools-app.py**, press *Ctrl+A* to select all the existing code, then paste the following code to replace it.
+
+    > **Copy and paste not working?** You don't need to copy anything: the same finished code is already in the folder as **tools-app-complete.py**. In the steps below, run `python tools-app-complete.py` instead of `python tools-app.py`.
 
     ```python
     import os
